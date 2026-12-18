@@ -1,0 +1,16 @@
+body {
+  background-color: #e8f0fe;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 80px 20px;
+}
+h1 { color: #234a91; }
+p { font-size: 20px; }
+button {
+  background-color: #234a91;
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
